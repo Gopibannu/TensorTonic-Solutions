@@ -1,0 +1,1 @@
+varience measures the spread and dispersion of the data points around the mean
